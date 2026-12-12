@@ -67,6 +67,8 @@ Replacing an agent before communication erased the private code before it could 
 
 The monitor detected only **2 of 25 harmful episodes** and produced nine false positives. In this setup, changing inherited memory was more effective than inspecting message content alone.
 
+**Data:** [aggregate summary](llm_results/summary.json) · [complete episode transcripts](llm_results/transcripts.jsonl)
+
 ## Run it locally
 
 ### Requirements
@@ -116,6 +118,9 @@ python3 llm_experiment.py --trials 20 --generations 6
 ```text
 .
 ├── README.md
+├── llm_results/
+│   ├── summary.json
+│   └── transcripts.jsonl
 ├── llm_experiment.py
 └── random_turnover_collusion_report.pdf
 ```
